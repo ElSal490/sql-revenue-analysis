@@ -1,1 +1,4 @@
--- Revenue & Growth Analysis SQL Queries
+-- Revenue & Growth Analysis Using SQL
+-- Author: Eliano Manuel Ferreira Salgado
+-- Description: This project analyzes revenue trends, top products,
+-- and regional performance using SQL.
